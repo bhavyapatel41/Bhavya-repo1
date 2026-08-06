@@ -1,2 +1,2 @@
-# Bhavya-repo1
+# Bhavya-repo
 This is my first repository
