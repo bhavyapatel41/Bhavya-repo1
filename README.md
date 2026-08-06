@@ -11,3 +11,7 @@
 2. mango.
 3. banana 
 
+**bold the things
+*a
+***c
+****d
