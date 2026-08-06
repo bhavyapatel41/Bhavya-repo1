@@ -7,7 +7,8 @@
 
 <h4>learning github</h4>
 
-apple. 
-mango. 
-banana. 
+1. apple.
+2. mango.
+3. banana
+4.  
 
