@@ -7,6 +7,7 @@
 
 <h4>learning github</h4>
 
-<ol>apple 
-mango
-banana</ol>
+apple. 
+mango. 
+banana. 
+
