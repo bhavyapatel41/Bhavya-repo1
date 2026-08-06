@@ -11,10 +11,9 @@
 2. mango.
 3. banana 
 
-**bold the things**.
-*a*. 
+**bold the things**. 
 
-**b**. 
+*a*. 
 
 ***c***. 
 
